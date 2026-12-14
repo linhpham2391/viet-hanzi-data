@@ -1,0 +1,96 @@
+VIET HANZI – THÔNG BÁO PHẦN MỀM VÀ DỮ LIỆU CỦA BÊN THỨ BA
+THIRD-PARTY SOFTWARE AND DATA NOTICES
+Cập nhật / Updated: 2026-12-01
+
+Mã nguồn, giao diện, lời khen, nội dung hướng dẫn và bảng nghĩa đặt tên của Viet Hanzi thuộc bản quyền của nhà phát triển Viet Hanzi.
+Các thành phần dưới đây là của bên thứ ba và được dùng theo giấy phép riêng của chúng. Giấy phép đó áp dụng cho chính thành phần đó, không thay đổi bởi Điều khoản sử dụng của Viet Hanzi.
+
+========================================================================
+A. DỮ LIỆU / DATA
+========================================================================
+
+1. CVDICT – Từ điển Trung–Việt / Chinese–Vietnamese dictionary
+   Tác giả / Author: Phong Phan
+   Nguồn / Source: https://github.com/ph0ngp/CVDICT  (version 1.0.1, 2024-12-02)
+   Giấy phép / License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+       https://creativecommons.org/licenses/by-sa/4.0/   – toàn văn: CC-BY-SA-4.0.txt
+   CVDICT dựa trên CC-CEDICT (MDBG, CC BY-SA 3.0) và CEDICT, Copyright (C) 1997, 1998 Paul Andrew Denisowski.
+   Dùng trong app: trường "vi" (nghĩa tiếng Việt), nghĩa của bộ thủ, và tệp hvwords.json
+   (từ tiếng Việt gốc Hán ở thẻ "Bạn biết rồi", lọc từ các mục CVDICT có âm Hán Việt trùng nghĩa tiếng Việt).
+   ĐÃ CHỈNH SỬA / MODIFIED: chọn một mục theo pinyin, bỏ mục họ/tên riêng, rút gọn và làm sạch nghĩa,
+       chuyển sang định dạng JSON theo từng chữ.
+   Phần chỉnh sửa này được cấp phép lại theo CC BY-SA 4.0 (ShareAlike).
+   KHÔNG BẢO ĐẢM: dữ liệu được cung cấp "nguyên trạng", xem Mục 5 của giấy phép CC BY-SA 4.0.
+
+2. Make Me a Hanzi – graphics.txt (nét chữ, đường giữa nét / stroke paths, medians)
+   qua hanzi-writer-data 2.0.1 (https://github.com/chanind/hanzi-writer-data)
+   Copyright 1999 Arphic Technology Co., Ltd.; copyright 2016 Shaunak Kishore
+   Nguồn / Source: https://github.com/skishore/makemeahanzi
+   Giấy phép / License: Arphic Public License – toàn văn: ARPHICPL.TXT
+   Dùng trong app: trường "d" (strokes, medians).
+   ĐÃ CHỈNH SỬA / MODIFIED: gộp nhiều chữ vào một tệp JSON theo cấp độ.
+
+3. Make Me a Hanzi – dictionary.txt (pinyin, nghĩa tiếng Anh, cấu tạo chữ, gợi ý nguồn gốc)
+   Copyright 2016 Shaunak Kishore; dựa trên Unihan (Unicode, Inc.) và CJKlib
+   Giấy phép / License: GNU LGPL phiên bản 3 hoặc mới hơn – toàn văn: LGPL-3.0.txt, GPL-3.0.txt
+   Dùng trong app: trường "py", "en", "rule", "a" (bộ thủ, nguồn gốc chữ).
+   ĐÃ CHỈNH SỬA / MODIFIED: chọn trường, dịch gợi ý nguồn gốc sang tiếng Việt, suy ra quy tắc viết.
+
+4. hanviet-pinyin-words – âm Hán Việt / Sino-Vietnamese readings
+   Copyright (c) 2024 Phong Phan – https://github.com/ph0ngp/hanviet-pinyin-words
+   Giấy phép / License: MIT – toàn văn: hanviet-pinyin-words-MIT.txt
+   Dùng trong app: trường "hv".
+
+5. HSK 3.0 character list – elkmovie/hsk30
+   Copyright (c) 2021 Pleco Inc. – https://github.com/elkmovie/hsk30
+   Giấy phép / License: MIT – toàn văn: hsk30-MIT.txt
+   HSK là nhãn hiệu của chủ sở hữu tương ứng. Viet Hanzi không liên kết và không được bảo trợ bởi
+   tổ chức khảo thí HSK; "HSK" chỉ dùng để mô tả trình độ.
+
+6. 通用规范汉字表 (2013) – danh mục chữ thông dụng, trích từ Unicode Unihan (trường kTGH)
+   Unicode Data Files, Copyright © Unicode, Inc. – Unicode License v3 (https://www.unicode.org/license.txt)
+
+TẢI DỮ LIỆU ĐÃ CHỈNH SỬA / GET THE MODIFIED DATA
+   Toàn bộ dữ liệu ở mục 1–6 sau khi chỉnh sửa được công bố miễn phí, kèm giấy phép, tại địa chỉ ghi
+   trong màn "Giấy phép & nguồn dữ liệu" của app (hoặc liên hệ email hỗ trợ để nhận bản sao).
+   Bạn được dùng phần dữ liệu đó theo đúng giấy phép gốc của nó, kể cả khi bản app bạn dùng được
+   phân phối qua App Store hoặc Google Play.
+
+========================================================================
+B. PHẦN MỀM / SOFTWARE
+========================================================================
+- Hanzi Writer 3.7.3 – Copyright (c) 2014 David Chanin – MIT (hanzi-writer-MIT.txt)
+- Be Vietnam Pro – Copyright 2021 The Be Vietnam Pro Project Authors – SIL OFL 1.1 (BeVietnamPro-OFL.txt)
+- Firebase JS SDK 12 – Copyright Google LLC – Apache License 2.0 (Apache-2.0.txt)
+- Capacitor (@capacitor/core, app, preferences) – Copyright (c) 2017-present Drifty Co. (Ionic) – MIT
+- @capacitor-community/text-to-speech – MIT
+- @revenuecat/purchases-capacitor – Copyright (c) RevenueCat, Inc. – MIT
+- @capgo/capacitor-social-login – Mozilla Public License 2.0 (MPL-2.0.txt),
+  mã nguồn / source: https://github.com/Cap-go/capacitor-social-login (dùng nguyên bản, không sửa đổi)
+
+----
+cnchar / cnchar-order (tên nét chuẩn theo bảng nét GB, dùng để gọi tên nét và rà soát thứ tự nét)
+https://github.com/theajack/cnchar · MIT License
+The MIT License (MIT)
+
+Copyright (c) 2017 - present theajack <theajack@qq.com>
+
+All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
