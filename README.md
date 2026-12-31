@@ -15,6 +15,7 @@ kể cả khi họ dùng ứng dụng qua App Store hoặc Google Play.
 | `data/ext*.json`, `trad*.json`, `rare*.json` | Chữ thông dụng mở rộng, chữ phồn thể, chữ hiếm và bộ thủ |
 | `data/levels.js` | Danh sách cấp độ |
 | `data/hvwords.json` | Từ tiếng Việt gốc Hán theo từng chữ (thẻ "Bạn biết rồi"): mục CVDICT có âm Hán Việt trùng nghĩa tiếng Việt · CC BY-SA 4.0 |
+| `data/vidu_tu_ghep.tsv` | Từ ghép ở nút "Ví dụ" (từ, pinyin, nghĩa tiếng Việt), lấy từ CVDICT, đã chọn lọc, sửa và rút gọn nghĩa · CC BY-SA 4.0. Câu ví dụ là nội dung riêng của Viet Hanzi, không nằm trong kho này |
 | `data/names.json` | Chỉ mục chữ cho tính năng "Tên bạn trong chữ Hán" (chứa nghĩa lấy từ CVDICT) |
 | `tools/` | Script tạo dữ liệu, gắn tên nét (`addsn.js`), rà và sửa thứ tự nét (`strict.js`, `fix14.js`), bảng dịch gợi ý nguồn gốc chữ sang tiếng Việt |
 | `LICENSES/` | Toàn văn mọi giấy phép, `THIRD_PARTY_NOTICES.txt` |
@@ -31,6 +32,7 @@ Mỗi chữ là một đối tượng JSON. **Mỗi trường giữ giấy phép
 | `d.radStrokes`, `unv` | Viet Hanzi | | Cùng giấy phép với trường `d` | `unv: 1` = chữ đang hiệu đính, nét chữ trong dữ liệu có thể khác dạng chuẩn |
 | `py`, `en`, `rule`, `a.et` | Make Me a Hanzi dictionary.txt (dựa trên Unihan, CJKlib) | © 2016 Shaunak Kishore | GNU LGPL 3.0 trở lên | Chọn trường; dịch gợi ý nguồn gốc sang tiếng Việt; suy ra quy tắc viết |
 | `hvwords.json` | CVDICT + hanviet-pinyin-words | © Phong Phan | CC BY-SA 4.0 | Lọc từ 2–3 chữ có âm Hán Việt xuất hiện nguyên văn trong nghĩa; bỏ tên riêng |
+| `vidu_tu_ghep.tsv` | CVDICT | © Phong Phan | CC BY-SA 4.0 | Chọn từ ghép theo chữ HSK; sửa nghĩa sai, rút gọn, ghép pinyin |
 | `hv`, `a.rd.hv` | [hanviet-pinyin-words](https://github.com/ph0ngp/hanviet-pinyin-words) | © 2024 Phong Phan | MIT | Chọn âm theo pinyin |
 | danh sách chữ HSK | [elkmovie/hsk30](https://github.com/elkmovie/hsk30) | © 2021 Pleco Inc. | MIT | Chia thành nhóm 300 chữ |
 | danh sách chữ thông dụng | 通用规范汉字表 qua Unicode Unihan (kTGH) | © Unicode, Inc. | Unicode License v3 | Chia nhóm |
